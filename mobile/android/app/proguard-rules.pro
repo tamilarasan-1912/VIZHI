@@ -1,0 +1,12 @@
+-dontwarn com.google.mlkit.vision.text.**
+-keep class com.google.mlkit.** { *; }
+-keep class com.google.android.gms.internal.mlkit_** { *; }
+-keep class com.google.android.libraries.vision.** { *; }
+-keep class androidx.work.** { *; }
+-keep class androidx.room.** { *; }
+-keep class * extends androidx.room.RoomDatabase { *; }
+-keep class com.ultralytics.** { *; }
+-keep class com.vizhi.app.** { *; }
+-keep class com.googlecode.tesseract.android.** { *; }
+-keep class com.googlecode.leptonica.android.** { *; }
+-keep class com.google.ai.edge.litert.** { *; }

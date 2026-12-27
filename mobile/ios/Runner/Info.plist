@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>$(DEVELOPMENT_LANGUAGE)</string>
+    <key>CFBundleDisplayName</key>
+    <string>VIZHI</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.vizhi.app</string>
+    <key>CFBundleName</key>
+    <string>VIZHI</string>
+    <key>NSCameraUsageDescription</key>
+    <string>VIZHI uses the camera strictly on-device to detect possible obstacles and read printed text.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>VIZHI uses the microphone strictly on-device for Tamil and English voice commands.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>VIZHI uses on-device speech recognition for hands-free voice commands.</string>
+    <key>NSMotionUsageDescription</key>
+    <string>VIZHI uses motion sensors to detect turns and refresh environmental announcements.</string>
+</dict>
+</plist>

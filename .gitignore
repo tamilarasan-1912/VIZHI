@@ -1,0 +1,7 @@
+﻿**/build/
+**/.dart_tool/
+**/.gradle/
+**/*.apk
+**/*.aab
+**/*.zip
+.DS_Store

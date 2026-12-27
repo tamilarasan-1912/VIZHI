@@ -1,0 +1,53 @@
+name: vizhi_mobile
+description: VIZHI — Offline-first, privacy-first assistive AI app for blind and low-vision users.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.12.2
+  crypto: ^3.0.6
+  flutter_tts: ^4.0.2
+  google_mlkit_text_recognition: ^1.0.3
+  path: ^1.9.1
+  permission_handler: ^13.1.1
+  sensors_plus: ^6.1.1
+  speech_to_text: ^7.5.0
+  sqflite: ^2.4.8
+  ultralytics_yolo: ^0.8.2
+
+  contracts:
+    path: ../../packages/contracts
+  perception:
+    path: ../../packages/perception
+  adaptive_scheduler:
+    path: ../../packages/adaptive_scheduler
+  safety_engine:
+    path: ../../packages/safety_engine
+  speech_engine:
+    path: ../../packages/speech_engine
+  localization:
+    path: ../../packages/localization
+  model_registry:
+    path: ../../packages/model_registry
+  storage:
+    path: ../../packages/storage
+  diagnostics:
+    path: ../../packages/diagnostics
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/models/
+    - assets/models/depth/
+    - assets/models/currency/
+    - assets/tessdata/
